@@ -1,0 +1,13 @@
+order_id,customer,product,qty_kg,order_date,status
+ORD-1031,Bean Bar,House Blend,20,2026-12-01,delivered
+ORD-1032,Hatch and Sons,Single Origin Ethiopia,8,2026-12-02,delivered
+ORD-1033,Two Fifty Sq.,Espresso Roast,30,2026-12-03,delivered
+ORD-1034,Kerry Kitchen,House Blend,12,2026-12-05,delivered
+ORD-1035,Atlantic Hotels,Decaf Blend,40,2026-12-08,shipped
+ORD-1036,the bean bar,Espresso Roast,15,2026-12-10,shipped
+ORD-1037,Northside Bakry Ltd,House Blend,10,2026-12-12,processing
+ORD-1038,Cork Coffee Collective,Single Origin Colombia,25,2026-12-14,processing
+ORD-1039,Hatch & Sons,House Blend,10,2026-12-16,processing
+ORD-1040,Atlantic Hotel Group,Espresso Roast,35,2026-12-18,processing
+ORD-1041,Two Fifty Square,Decaf Blend,6,2026-12-19,processing
+ORD-1042,Kerry Kitchen Company,Espresso Roast,14,2026-12-20,processing

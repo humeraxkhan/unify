@@ -1,0 +1,9 @@
+invoice_id,bill_to,amount_eur,issued,due,paid
+INV-2201,BEAN BAR LTD,640.00,2026-11-05,2026-12-05,yes
+INV-2202,Hatch & Sons Café,312.00,2026-11-08,2026-12-08,no
+INV-2203,Two Fifty Square,960.00,2026-11-10,2026-12-10,yes
+INV-2204,Kerry Kitchen Co,384.00,2026-11-15,2026-12-15,no
+INV-2205,Atlantic Hotel Group Ltd,1280.00,2026-11-20,2026-12-20,no
+INV-2206,Northside Bakery,320.00,2026-11-25,2026-12-25,no
+INV-2207,Cork Coffee Collective,800.00,2026-12-01,2026-12-31,no
+INV-2208,The Bean Bar,480.00,2026-12-10,2027-01-09,no
